@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "minimumSupportedAppVersion": 1,
-  "generatedAt": "2026-12-30T11:59:39.358Z",
-  "lastUpdatedAt": "2026-12-30T11:59:39.358Z",
-  "generatedAtEpochMs": 1798631979358,
+  "generatedAt": "2026-12-30T14:36:12.091Z",
+  "lastUpdatedAt": "2026-12-30T14:36:12.091Z",
+  "generatedAtEpochMs": 1798641372091,
   "languages": [
     "en",
     "hi"
@@ -27,32 +27,32 @@
     "catalog/boards.json": {
       "path": "catalog/boards.json",
       "sizeBytes": 411,
-      "sha256": "9d86a9256076b22fe4dd9725b51855d343162a48a691fa28192a5d1d39ba1578"
+      "sha256": "c2ed3e09b61f1fe7ecf8dea83825f85fd011a9bab2c91c26ac301646b011bb62"
     },
     "catalog/classes.json": {
       "path": "catalog/classes.json",
-      "sizeBytes": 1063,
-      "sha256": "dcb1ae2eeee599aa4daa90928a46e834e4e39b42e8e14b830ac0ad404ee68530"
+      "sizeBytes": 1061,
+      "sha256": "6f377d6792e9cc5ac7744cbe60ded7808454e9e0b1aa947d011f7ed5e91f743a"
     },
     "catalog/streams.json": {
       "path": "catalog/streams.json",
       "sizeBytes": 1087,
-      "sha256": "3031594bcf0b9aad49fae72f962ebdf01ca3f85fddaf223649749a5effffc04e"
+      "sha256": "feaf0f20f63b308bad84e7455de03489f9634e662cc526fdb6e10e833981ae6c"
     },
     "catalog/subjects.json": {
       "path": "catalog/subjects.json",
       "sizeBytes": 5614,
-      "sha256": "53add66e82cb645a5648fd8518d368129a8a94f588d44b1183dcd7154b7c9e3d"
+      "sha256": "54543be7bf47d2055e39a22484b3d43b3a430352110d20634522fb3a477eda49"
     },
     "catalog/categories.json": {
       "path": "catalog/categories.json",
       "sizeBytes": 1750,
-      "sha256": "f372075e4c61312dfb1daa9daa53ecfcd445bcec5a7b388ab9a2aefcaa450c64"
+      "sha256": "b6e0198e17657648e24d43f8e79af8aca7de29cbf54355be87fd407a48214f9e"
     },
     "metadata/compatibility.json": {
       "path": "metadata/compatibility.json",
       "sizeBytes": 261,
-      "sha256": "f548b44d82156c9977c74608ebf0280cfe6cdd19df4f105770563106ca780931"
+      "sha256": "e095ecaaae7509cced0f3d1f3b1fba728f08addb023cfa91a07c29b5cc0ac206"
     }
   },
   "paperShards": [],

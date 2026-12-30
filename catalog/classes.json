@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "classes": [
     {
       "classId": "class_9",
@@ -27,7 +27,7 @@
       "classNumber": 11,
       "label": "Class 11",
       "labelHi": "कक्षा 11",
-      "requiresStream": false,
+      "requiresStream": true,
       "sortOrder": 0,
       "availabilityStatus": "COMING_SOON",
       "isActive": false
@@ -37,7 +37,7 @@
       "classNumber": 12,
       "label": "Class 12",
       "labelHi": "कक्षा 12",
-      "requiresStream": false,
+      "requiresStream": true,
       "sortOrder": 0,
       "availabilityStatus": "ACTIVE",
       "isActive": true
