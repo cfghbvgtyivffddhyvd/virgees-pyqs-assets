@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "minimumSupportedAppVersion": 1,
+  "generatedAt": "2026-12-30T11:59:39.358Z",
+  "lastUpdatedAt": "2026-12-30T11:59:39.358Z",
+  "generatedAtEpochMs": 1798631979358,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "assetsRepository": {
+    "owner": "cfghbvgtyivffddhyvd",
+    "repo": "virgees-pyqs-assets",
+    "branch": "main"
+  },
+  "counts": {
+    "boards": 1,
+    "classes": 4,
+    "streams": 4,
+    "subjects": 15,
+    "categories": 9,
+    "papers": 0,
+    "shards": 0
+  },
+  "files": {
+    "catalog/boards.json": {
+      "path": "catalog/boards.json",
+      "sizeBytes": 411,
+      "sha256": "9d86a9256076b22fe4dd9725b51855d343162a48a691fa28192a5d1d39ba1578"
+    },
+    "catalog/classes.json": {
+      "path": "catalog/classes.json",
+      "sizeBytes": 1063,
+      "sha256": "dcb1ae2eeee599aa4daa90928a46e834e4e39b42e8e14b830ac0ad404ee68530"
+    },
+    "catalog/streams.json": {
+      "path": "catalog/streams.json",
+      "sizeBytes": 1087,
+      "sha256": "3031594bcf0b9aad49fae72f962ebdf01ca3f85fddaf223649749a5effffc04e"
+    },
+    "catalog/subjects.json": {
+      "path": "catalog/subjects.json",
+      "sizeBytes": 5614,
+      "sha256": "53add66e82cb645a5648fd8518d368129a8a94f588d44b1183dcd7154b7c9e3d"
+    },
+    "catalog/categories.json": {
+      "path": "catalog/categories.json",
+      "sizeBytes": 1750,
+      "sha256": "f372075e4c61312dfb1daa9daa53ecfcd445bcec5a7b388ab9a2aefcaa450c64"
+    },
+    "metadata/compatibility.json": {
+      "path": "metadata/compatibility.json",
+      "sizeBytes": 261,
+      "sha256": "f548b44d82156c9977c74608ebf0280cfe6cdd19df4f105770563106ca780931"
+    }
+  },
+  "paperShards": [],
+  "compatibility": {
+    "minSchemaVersion": 1,
+    "maxSchemaVersion": 1,
+    "encryptionFormats": [
+      "none",
+      "pyqenc-v1"
+    ]
+  }
+}

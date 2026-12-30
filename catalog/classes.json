@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "classes": [
+    {
+      "classId": "class_9",
+      "classNumber": 9,
+      "label": "Class 9",
+      "labelHi": "कक्षा 9",
+      "requiresStream": false,
+      "sortOrder": 0,
+      "availabilityStatus": "COMING_SOON",
+      "isActive": false
+    },
+    {
+      "classId": "class_10",
+      "classNumber": 10,
+      "label": "Class 10",
+      "labelHi": "कक्षा 10",
+      "requiresStream": false,
+      "sortOrder": 0,
+      "availabilityStatus": "ACTIVE",
+      "isActive": true
+    },
+    {
+      "classId": "class_11",
+      "classNumber": 11,
+      "label": "Class 11",
+      "labelHi": "कक्षा 11",
+      "requiresStream": false,
+      "sortOrder": 0,
+      "availabilityStatus": "COMING_SOON",
+      "isActive": false
+    },
+    {
+      "classId": "class_12",
+      "classNumber": 12,
+      "label": "Class 12",
+      "labelHi": "कक्षा 12",
+      "requiresStream": false,
+      "sortOrder": 0,
+      "availabilityStatus": "ACTIVE",
+      "isActive": true
+    }
+  ]
+}

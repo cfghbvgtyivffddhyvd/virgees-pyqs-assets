@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "minSchemaVersion": 1,
+  "maxSchemaVersion": 1,
+  "minimumSupportedAppVersion": 1,
+  "supportedLanguages": [
+    "en",
+    "hi"
+  ],
+  "encryptionFormats": [
+    "none",
+    "pyqenc-v1"
+  ],
+  "updatedAt": "2026-12-30T11:59:39.358Z"
+}

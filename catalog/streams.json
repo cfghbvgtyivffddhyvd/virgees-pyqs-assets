@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "streams": [
+    {
+      "streamId": "commerce",
+      "label": "Commerce",
+      "shortCode": "COMMERCE",
+      "labelHi": "वाणिज्य",
+      "shortCodeHi": "वाणिज्य",
+      "sortOrder": 0,
+      "isActive": true
+    },
+    {
+      "streamId": "pcb",
+      "label": "PCB",
+      "shortCode": "PCB",
+      "labelHi": "पीसीबी (जीव विज्ञान वर्ग)",
+      "shortCodeHi": "पीसीबी",
+      "sortOrder": 0,
+      "isActive": true
+    },
+    {
+      "streamId": "pcm",
+      "label": "PCM",
+      "shortCode": "PCM",
+      "labelHi": "पीसीएम (गणित वर्ग)",
+      "shortCodeHi": "पीसीएम",
+      "sortOrder": 0,
+      "isActive": true
+    },
+    {
+      "streamId": "pcmb",
+      "label": "PCMB",
+      "shortCode": "PCMB",
+      "labelHi": "पीसीएमबी (गणित एवं जीव विज्ञान)",
+      "shortCodeHi": "पीसीएमबी",
+      "sortOrder": 0,
+      "isActive": true
+    }
+  ]
+}

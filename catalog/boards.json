@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "boards": [
+    {
+      "boardId": "mp-board",
+      "shortName": "MP Board",
+      "fullName": "MP Board",
+      "acronym": "MP-BOARD",
+      "shortNameHi": "एमपी बोर्ड",
+      "fullNameHi": "मध्य प्रदेश माध्यमिक शिक्षा मण्डल",
+      "sortOrder": 0,
+      "isActive": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "categories": [
+    {
+      "categoryCode": "MAIN",
+      "labelEn": "Main Exam",
+      "labelHi": "मुख्य परीक्षा",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "categoryCode": "ANNUAL",
+      "labelEn": "Annual Exam",
+      "labelHi": "वार्षिक परीक्षा",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "categoryCode": "SUPPLEMENTARY",
+      "labelEn": "Supplementary Exam",
+      "labelHi": "पूरक परीक्षा",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "categoryCode": "HALF_YEARLY",
+      "labelEn": "Half-Yearly Exam",
+      "labelHi": "अर्धवार्षिक परीक्षा",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "categoryCode": "QUARTERLY",
+      "labelEn": "Quarterly Exam",
+      "labelHi": "त्रैमासिक परीक्षा",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "categoryCode": "PRE_BOARD",
+      "labelEn": "Pre-Board Exam",
+      "labelHi": "प्री-बोर्ड परीक्षा",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "categoryCode": "MODEL",
+      "labelEn": "Model Paper",
+      "labelHi": "मॉडल पेपर",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "categoryCode": "SAMPLE",
+      "labelEn": "Sample Paper",
+      "labelHi": "सैंपल पेपर",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "categoryCode": "PRACTICE",
+      "labelEn": "Mock Test",
+      "labelHi": "अभ्यास परीक्षा",
+      "sortOrder": 9,
+      "isActive": true
+    }
+  ]
+}
