@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 8,
+  "catalogVersion": 9,
   "shardKey": "class-12",
   "classId": "class_12",
   "streamId": null,
