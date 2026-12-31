@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 9,
+  "catalogVersion": 10,
   "minimumSupportedAppVersion": 1,
-  "generatedAt": "2026-12-31T15:47:08.627Z",
-  "lastUpdatedAt": "2026-12-31T15:47:08.627Z",
-  "generatedAtEpochMs": 1798732028627,
+  "generatedAt": "2026-12-31T16:32:14.872Z",
+  "lastUpdatedAt": "2026-12-31T16:32:14.872Z",
+  "generatedAtEpochMs": 1798734734872,
   "languages": [
     "en",
     "hi"
@@ -26,38 +26,38 @@
   "files": {
     "catalog/boards.json": {
       "path": "catalog/boards.json",
-      "sizeBytes": 446,
-      "sha256": "f17d1552a364f46e22a066a668e3db5e6448f92e6699e2b170e02e22c63d21a5"
+      "sizeBytes": 447,
+      "sha256": "c9c9b3f2fb903641cd914b3b7ba1c5a822dfdd56505521dabeb7a30ce31b76c4"
     },
     "catalog/classes.json": {
       "path": "catalog/classes.json",
-      "sizeBytes": 1061,
-      "sha256": "bfbb6e8736d7376a625fd2a3cf5495eb0e372309e0095a37ea6a54d43a633959"
+      "sizeBytes": 1062,
+      "sha256": "c2b0338aed9220a5084c5f929db2483008ce3a902e4a757d66cbf63583913b99"
     },
     "catalog/streams.json": {
       "path": "catalog/streams.json",
-      "sizeBytes": 1087,
-      "sha256": "f3a6d56860d16aac318c52653f531a2e341ac96ed42b506bf1dbc0c211c1dcdc"
+      "sizeBytes": 1088,
+      "sha256": "1437095fd5a9506ddde4cb66e0078132c38d6ca40061d2c1f75f19c698bd1bf4"
     },
     "catalog/subjects.json": {
       "path": "catalog/subjects.json",
-      "sizeBytes": 5614,
-      "sha256": "94759051a96f495e38c83a55bef5c437c73c46943b4a21c829b56d43e4a7f2c2"
+      "sizeBytes": 5615,
+      "sha256": "3f63d01f1c44693a2be4a931446cc5f2cf839a65d0a7887e57578793fe583bb4"
     },
     "catalog/categories.json": {
       "path": "catalog/categories.json",
-      "sizeBytes": 1750,
-      "sha256": "010b166e943ff249254dc197217a6cc84b458e8367cf19e57067c0517cc7f819"
+      "sizeBytes": 1751,
+      "sha256": "7680e58f068bf627c0a67e5270fae3f77843e47bc7c89d41663c92aa8aa2a377"
     },
     "catalog/papers/class-12.json": {
       "path": "catalog/papers/class-12.json",
-      "sizeBytes": 3891,
-      "sha256": "06ec7ad62ba36f37308296b2ce15a32b91c8100d82318709a8680a9b163f634b"
+      "sizeBytes": 9112,
+      "sha256": "841aa1531131e249fbc3daac4595666e9abe5c9037b4e62dea3379b023b2d70c"
     },
     "metadata/compatibility.json": {
       "path": "metadata/compatibility.json",
       "sizeBytes": 261,
-      "sha256": "0a76578585d5239b68f1708f5cefb540982e7ed40c14eebf5c9d9136ecac78f8"
+      "sha256": "3d0476f080c067ce37949409075845e1e1a9e844e09a638b4250efd00f7902be"
     }
   },
   "paperShards": [
@@ -67,8 +67,8 @@
       "classId": "class_12",
       "streamId": null,
       "paperCount": 5,
-      "sizeBytes": 3891,
-      "sha256": "06ec7ad62ba36f37308296b2ce15a32b91c8100d82318709a8680a9b163f634b"
+      "sizeBytes": 9112,
+      "sha256": "841aa1531131e249fbc3daac4595666e9abe5c9037b4e62dea3379b023b2d70c"
     }
   ],
   "compatibility": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 9,
+  "catalogVersion": 10,
   "shardKey": "class-12",
   "classId": "class_12",
   "streamId": null,
@@ -29,7 +29,29 @@
       "releaseVersion": 6,
       "isActive": true,
       "updatedAtEpochMs": 1798729071555,
-      "assets": []
+      "assets": [
+        {
+          "assetId": "ast_7a79a002e8da4ad8",
+          "paperId": "mp-board-class-12-gen-hindi-2026",
+          "assetType": "QUESTION_PAPER",
+          "fileFormat": "pyqenc",
+          "fileSizeBytes": 62456,
+          "pageCount": 1,
+          "assetUrl": "https://github.com/cfghbvgtyivffddhyvd/virgees-pyqs-assets/releases/download/pyqs-mp-board-2026/mp-board-class-12-gen-hindi-2026_v1.pdf.pyqenc",
+          "sha256Checksum": "aae494842460302f64da959dc2c8859774965a400404137560956adf9f3c0e6d",
+          "isEncrypted": true,
+          "encryptionFormat": "pyqenc-v1",
+          "containerVersion": 1,
+          "keyVersion": 1,
+          "plaintextSha256": "aae494842460302f64da959dc2c8859774965a400404137560956adf9f3c0e6d",
+          "ciphertextSha256": "7cacbc354fa6a9ee239308b64f4c031a0cc95f62de4cebd0e1b5429a30be233b",
+          "encryptedSizeBytes": 62497,
+          "contentVersion": 1,
+          "supportsRangeVerified": false,
+          "isAvailable": true,
+          "updatedAtEpochMs": 1798729061981
+        }
+      ]
     },
     {
       "paperId": "mp-board-class-12-gen-hindi-2025",
@@ -54,7 +76,29 @@
       "releaseVersion": 7,
       "isActive": true,
       "updatedAtEpochMs": 1798729085683,
-      "assets": []
+      "assets": [
+        {
+          "assetId": "ast_5482ef641143438a",
+          "paperId": "mp-board-class-12-gen-hindi-2025",
+          "assetType": "QUESTION_PAPER",
+          "fileFormat": "pyqenc",
+          "fileSizeBytes": 65855,
+          "pageCount": 1,
+          "assetUrl": "https://github.com/cfghbvgtyivffddhyvd/virgees-pyqs-assets/releases/download/pyqs-mp-board-2025/mp-board-class-12-gen-hindi-2025_v1.pdf.pyqenc",
+          "sha256Checksum": "1fd5d28cb19ead1e3d39b3d6b43f0f0109f36f5588ab3d40fb09a0a2200fb230",
+          "isEncrypted": true,
+          "encryptionFormat": "pyqenc-v1",
+          "containerVersion": 1,
+          "keyVersion": 1,
+          "plaintextSha256": "1fd5d28cb19ead1e3d39b3d6b43f0f0109f36f5588ab3d40fb09a0a2200fb230",
+          "ciphertextSha256": "1bdd7fdc648feb82984a9336cec09c374ecb3c8ab694c14e66a37460469555e6",
+          "encryptedSizeBytes": 65896,
+          "contentVersion": 1,
+          "supportsRangeVerified": false,
+          "isAvailable": true,
+          "updatedAtEpochMs": 1798729009674
+        }
+      ]
     },
     {
       "paperId": "mp-board-class-12-gen-hindi-2024",
@@ -79,7 +123,29 @@
       "releaseVersion": 5,
       "isActive": true,
       "updatedAtEpochMs": 1798728936448,
-      "assets": []
+      "assets": [
+        {
+          "assetId": "ast_b82b9b218f92428f",
+          "paperId": "mp-board-class-12-gen-hindi-2024",
+          "assetType": "QUESTION_PAPER",
+          "fileFormat": "pyqenc",
+          "fileSizeBytes": 62289,
+          "pageCount": 1,
+          "assetUrl": "https://github.com/cfghbvgtyivffddhyvd/virgees-pyqs-assets/releases/download/pyqs-mp-board-2024/mp-board-class-12-gen-hindi-2024_v1.pdf.pyqenc",
+          "sha256Checksum": "ecb615c2acec29d4d1e6c874fc238f02e846476da576b4fab34a018122579ca0",
+          "isEncrypted": true,
+          "encryptionFormat": "pyqenc-v1",
+          "containerVersion": 1,
+          "keyVersion": 1,
+          "plaintextSha256": "ecb615c2acec29d4d1e6c874fc238f02e846476da576b4fab34a018122579ca0",
+          "ciphertextSha256": "896dba4d0cd5d05b3e12819d3168310a34634f3edab56748b7ebadbc000c9ec2",
+          "encryptedSizeBytes": 62330,
+          "contentVersion": 1,
+          "supportsRangeVerified": false,
+          "isAvailable": true,
+          "updatedAtEpochMs": 1798728916405
+        }
+      ]
     },
     {
       "paperId": "mp-board-class-12-gen-hindi-2023",
@@ -104,7 +170,29 @@
       "releaseVersion": 4,
       "isActive": true,
       "updatedAtEpochMs": 1798728865782,
-      "assets": []
+      "assets": [
+        {
+          "assetId": "ast_ce1f7b5620e34add",
+          "paperId": "mp-board-class-12-gen-hindi-2023",
+          "assetType": "QUESTION_PAPER",
+          "fileFormat": "pyqenc",
+          "fileSizeBytes": 64473,
+          "pageCount": 1,
+          "assetUrl": "https://github.com/cfghbvgtyivffddhyvd/virgees-pyqs-assets/releases/download/pyqs-mp-board-2023/mp-board-class-12-gen-hindi-2023_v1.pdf.pyqenc",
+          "sha256Checksum": "0e07a3c5bd10a994ec410670e59e13281ebd7944f71c330e8c041f6c0d3b5d33",
+          "isEncrypted": true,
+          "encryptionFormat": "pyqenc-v1",
+          "containerVersion": 1,
+          "keyVersion": 1,
+          "plaintextSha256": "0e07a3c5bd10a994ec410670e59e13281ebd7944f71c330e8c041f6c0d3b5d33",
+          "ciphertextSha256": "1d3f1bf4ff0a2ed1119819318582ec4a2ac3cb6757f8af96aed5101d9a33644e",
+          "encryptedSizeBytes": 64514,
+          "contentVersion": 1,
+          "supportsRangeVerified": false,
+          "isAvailable": true,
+          "updatedAtEpochMs": 1798728846071
+        }
+      ]
     },
     {
       "paperId": "mp-board-class-12-gen-hindi-2022",
@@ -129,7 +217,29 @@
       "releaseVersion": 3,
       "isActive": true,
       "updatedAtEpochMs": 1798728714922,
-      "assets": []
+      "assets": [
+        {
+          "assetId": "ast_05407c6bd4864782",
+          "paperId": "mp-board-class-12-gen-hindi-2022",
+          "assetType": "QUESTION_PAPER",
+          "fileFormat": "pyqenc",
+          "fileSizeBytes": 60925,
+          "pageCount": 1,
+          "assetUrl": "https://github.com/cfghbvgtyivffddhyvd/virgees-pyqs-assets/releases/download/pyqs-mp-board-2022/mp-board-class-12-gen-hindi-2022_v1.pdf.pyqenc",
+          "sha256Checksum": "34559140c0a576cd56cf55c577b2da937bd13d6bd828e7cf39f75f30b5dec44b",
+          "isEncrypted": true,
+          "encryptionFormat": "pyqenc-v1",
+          "containerVersion": 1,
+          "keyVersion": 1,
+          "plaintextSha256": "34559140c0a576cd56cf55c577b2da937bd13d6bd828e7cf39f75f30b5dec44b",
+          "ciphertextSha256": "94290b62a84c3dfc26d80700ffe279cf3017a9a6e2da1952c0524167b6d67fb3",
+          "encryptedSizeBytes": 60966,
+          "contentVersion": 1,
+          "supportsRangeVerified": false,
+          "isAvailable": true,
+          "updatedAtEpochMs": 1798728696100
+        }
+      ]
     }
   ]
 }
