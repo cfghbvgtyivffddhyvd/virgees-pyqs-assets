@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 10,
+  "catalogVersion": 12,
   "boards": [
     {
       "boardId": "mp-board",
